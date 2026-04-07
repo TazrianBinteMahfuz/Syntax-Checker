@@ -1,0 +1,15 @@
+int main() {
+
+    int a;
+    int b;
+    int sum
+
+    printf("The two integers are : ";
+    scanf("%d %d", &a, &b);
+
+    sum = a + b;
+
+    print("Sum: %d", sum);
+
+    return 0;
+}
